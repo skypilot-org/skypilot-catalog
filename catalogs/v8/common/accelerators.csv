@@ -9,9 +9,8 @@ A40,"['RunPod', 'Shadeform']"
 A4000,"['Paperspace', 'PrimeIntellect', 'Shadeform']"
 A5000,['Shadeform']
 A6000,"['Lambda', 'PrimeIntellect', 'Shadeform']"
-B200,"['AWS', 'GCP', 'Lambda', 'Modal', 'OCI', 'PrimeIntellect', 'RunPod', 'Verda', 'nebius']"
-B300,"['AWS', 'Modal', 'OCI', 'Shadeform', 'nebius']"
-GAUDI2,['Shadeform']
+B200,"['AWS', 'GCP', 'Lambda', 'Modal', 'OCI', 'PrimeIntellect', 'RunPod', 'nebius']"
+B300,"['AWS', 'Modal', 'OCI', 'Shadeform', 'Verda', 'nebius']"
 GB200,['OCI']
 GB300,['OCI']
 GH200,['Lambda']
@@ -40,7 +39,6 @@ RTX PRO 4500,['AWS']
 RTX-6000-Ada,['Verda']
 RTX-A6000,['Verda']
 RTX-PRO-6000,"['Modal', 'Verda']"
-RTX-PRO-6000-CC,['Verda']
 RTX2000-Ada,['RunPod']
 RTX3060,['Vast']
 RTX3090,"['RunPod', 'Vast']"
@@ -51,7 +49,7 @@ RTX4090,"['RunPod', 'Shadeform', 'Vast']"
 RTX5070,['Vast']
 RTX5090,"['RunPod', 'Vast', 'Yotta']"
 RTX5880-Ada,['Vast']
-RTX6000,"['Lambda', 'Shadeform', 'nebius']"
+RTX6000,"['Lambda', 'Seeweb', 'Shadeform', 'nebius']"
 RTX6000-Ada,"['RunPod', 'Vast']"
 RTX6000Ada,"['PrimeIntellect', 'Shadeform']"
 RTXA4000,['RunPod']
