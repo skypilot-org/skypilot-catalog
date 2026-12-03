@@ -34211,7 +34211,6 @@ z3-highmem-88-standardlssd,88.0,704.0,,,,us-west1,us-west1-b,9.0548,5.33122
 ,,,T4,1,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 16384}}]},me-west1,me-west1-c,0.385,0.1194
 ,,,T4,1,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 16384}}]},northamerica-northeast1,northamerica-northeast1-c,0.385,0.1598
 ,,,T4,1,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 16384}}]},southamerica-east1,southamerica-east1-a,0.48,0.2851
-,,,T4,1,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 16384}}]},southamerica-east1,southamerica-east1-b,0.48,0.2851
 ,,,T4,1,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 16384}}]},southamerica-east1,southamerica-east1-c,0.48,0.2851
 ,,,T4,1,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 16384}}]},us-central1,us-central1-a,0.35,0.21
 ,,,T4,1,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 16384}}]},us-central1,us-central1-b,0.35,0.21
@@ -34262,7 +34261,6 @@ z3-highmem-88-standardlssd,88.0,704.0,,,,us-west1,us-west1-b,9.0548,5.33122
 ,,,T4,2,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 16384}}]},me-west1,me-west1-c,0.77,0.2388
 ,,,T4,2,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 16384}}]},northamerica-northeast1,northamerica-northeast1-c,0.77,0.3196
 ,,,T4,2,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 16384}}]},southamerica-east1,southamerica-east1-a,0.96,0.5702
-,,,T4,2,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 16384}}]},southamerica-east1,southamerica-east1-b,0.96,0.5702
 ,,,T4,2,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 16384}}]},southamerica-east1,southamerica-east1-c,0.96,0.5702
 ,,,T4,2,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 16384}}]},us-central1,us-central1-a,0.7,0.42
 ,,,T4,2,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 16384}}]},us-central1,us-central1-b,0.7,0.42
@@ -34313,7 +34311,6 @@ z3-highmem-88-standardlssd,88.0,704.0,,,,us-west1,us-west1-b,9.0548,5.33122
 ,,,T4,4,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 16384}}]},me-west1,me-west1-c,1.54,0.4776
 ,,,T4,4,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 16384}}]},northamerica-northeast1,northamerica-northeast1-c,1.54,0.6392
 ,,,T4,4,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 16384}}]},southamerica-east1,southamerica-east1-a,1.92,1.1404
-,,,T4,4,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 16384}}]},southamerica-east1,southamerica-east1-b,1.92,1.1404
 ,,,T4,4,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 16384}}]},southamerica-east1,southamerica-east1-c,1.92,1.1404
 ,,,T4,4,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 16384}}]},us-central1,us-central1-a,1.4,0.84
 ,,,T4,4,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 16384}}]},us-central1,us-central1-b,1.4,0.84
