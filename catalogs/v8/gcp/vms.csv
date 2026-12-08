@@ -6401,6 +6401,7 @@ c4-highmem-144-lssd,144.0,1116.0,,,,us-south1,us-south1-b,11.0736,2.28416
 c4-highmem-144-lssd,144.0,1116.0,,,,us-west1,us-west1-a,9.38441,5.61697
 c4-highmem-144-lssd,144.0,1116.0,,,,us-west1,us-west1-b,9.38441,5.61697
 c4-highmem-144-lssd,144.0,1116.0,,,,us-west1,us-west1-c,9.38441,5.61697
+c4-highmem-144-lssd,144.0,1116.0,,,,us-west2,us-west2-a,11.281,3.36539
 c4-highmem-144-lssd,144.0,1116.0,,,,us-west2,us-west2-c,11.281,3.36539
 c4-highmem-144-lssd,144.0,1116.0,,,,us-west3,us-west3-a,11.281,3.8398
 c4-highmem-144-lssd,144.0,1116.0,,,,us-west3,us-west3-b,11.281,3.8398
@@ -6608,6 +6609,7 @@ c4-highmem-16-lssd,16.0,124.0,,,,us-south1,us-south1-b,1.2304,0.2538
 c4-highmem-16-lssd,16.0,124.0,,,,us-west1,us-west1-a,1.04271,0.62411
 c4-highmem-16-lssd,16.0,124.0,,,,us-west1,us-west1-b,1.04271,0.62411
 c4-highmem-16-lssd,16.0,124.0,,,,us-west1,us-west1-c,1.04271,0.62411
+c4-highmem-16-lssd,16.0,124.0,,,,us-west2,us-west2-a,1.25344,0.37393
 c4-highmem-16-lssd,16.0,124.0,,,,us-west2,us-west2-c,1.25344,0.37393
 c4-highmem-16-lssd,16.0,124.0,,,,us-west3,us-west3-a,1.25344,0.42664
 c4-highmem-16-lssd,16.0,124.0,,,,us-west3,us-west3-b,1.25344,0.42664
@@ -6815,6 +6817,7 @@ c4-highmem-192-lssd,192.0,1488.0,,,,us-south1,us-south1-b,14.7648,3.04555
 c4-highmem-192-lssd,192.0,1488.0,,,,us-west1,us-west1-a,12.51254,7.4893
 c4-highmem-192-lssd,192.0,1488.0,,,,us-west1,us-west1-b,12.51254,7.4893
 c4-highmem-192-lssd,192.0,1488.0,,,,us-west1,us-west1-c,12.51254,7.4893
+c4-highmem-192-lssd,192.0,1488.0,,,,us-west2,us-west2-a,15.04133,4.48718
 c4-highmem-192-lssd,192.0,1488.0,,,,us-west2,us-west2-c,15.04133,4.48718
 c4-highmem-192-lssd,192.0,1488.0,,,,us-west3,us-west3-a,15.04133,5.11973
 c4-highmem-192-lssd,192.0,1488.0,,,,us-west3,us-west3-b,15.04133,5.11973
@@ -7138,6 +7141,7 @@ c4-highmem-24-lssd,24.0,186.0,,,,us-south1,us-south1-b,1.8456,0.38069
 c4-highmem-24-lssd,24.0,186.0,,,,us-west1,us-west1-a,1.56407,0.93616
 c4-highmem-24-lssd,24.0,186.0,,,,us-west1,us-west1-b,1.56407,0.93616
 c4-highmem-24-lssd,24.0,186.0,,,,us-west1,us-west1-c,1.56407,0.93616
+c4-highmem-24-lssd,24.0,186.0,,,,us-west2,us-west2-a,1.88017,0.5609
 c4-highmem-24-lssd,24.0,186.0,,,,us-west2,us-west2-c,1.88017,0.5609
 c4-highmem-24-lssd,24.0,186.0,,,,us-west3,us-west3-a,1.88017,0.63997
 c4-highmem-24-lssd,24.0,186.0,,,,us-west3,us-west3-b,1.88017,0.63997
@@ -7334,6 +7338,7 @@ c4-highmem-288-lssd,288.0,2232.0,,,,us-south1,us-south1-b,22.1472,4.56833
 c4-highmem-288-lssd,288.0,2232.0,,,,us-west1,us-west1-a,18.76882,11.23394
 c4-highmem-288-lssd,288.0,2232.0,,,,us-west1,us-west1-b,18.76882,11.23394
 c4-highmem-288-lssd,288.0,2232.0,,,,us-west1,us-west1-c,18.76882,11.23394
+c4-highmem-288-lssd,288.0,2232.0,,,,us-west2,us-west2-a,22.562,6.73078
 c4-highmem-288-lssd,288.0,2232.0,,,,us-west2,us-west2-c,22.562,6.73078
 c4-highmem-288-lssd,288.0,2232.0,,,,us-west3,us-west3-a,22.562,7.67959
 c4-highmem-288-lssd,288.0,2232.0,,,,us-west3,us-west3-b,22.562,7.67959
@@ -7602,6 +7607,7 @@ c4-highmem-32-lssd,32.0,248.0,,,,us-south1,us-south1-b,2.4608,0.50759
 c4-highmem-32-lssd,32.0,248.0,,,,us-west1,us-west1-a,2.08542,1.24822
 c4-highmem-32-lssd,32.0,248.0,,,,us-west1,us-west1-b,2.08542,1.24822
 c4-highmem-32-lssd,32.0,248.0,,,,us-west1,us-west1-c,2.08542,1.24822
+c4-highmem-32-lssd,32.0,248.0,,,,us-west2,us-west2-a,2.50689,0.74786
 c4-highmem-32-lssd,32.0,248.0,,,,us-west2,us-west2-c,2.50689,0.74786
 c4-highmem-32-lssd,32.0,248.0,,,,us-west3,us-west3-a,2.50689,0.85329
 c4-highmem-32-lssd,32.0,248.0,,,,us-west3,us-west3-b,2.50689,0.85329
@@ -7809,6 +7815,7 @@ c4-highmem-4-lssd,4.0,31.0,,,,us-south1,us-south1-b,0.3076,0.06345
 c4-highmem-4-lssd,4.0,31.0,,,,us-west1,us-west1-a,0.26068,0.15603
 c4-highmem-4-lssd,4.0,31.0,,,,us-west1,us-west1-b,0.26068,0.15603
 c4-highmem-4-lssd,4.0,31.0,,,,us-west1,us-west1-c,0.26068,0.15603
+c4-highmem-4-lssd,4.0,31.0,,,,us-west2,us-west2-a,0.31336,0.09348
 c4-highmem-4-lssd,4.0,31.0,,,,us-west2,us-west2-c,0.31336,0.09348
 c4-highmem-4-lssd,4.0,31.0,,,,us-west3,us-west3-a,0.31336,0.10666
 c4-highmem-4-lssd,4.0,31.0,,,,us-west3,us-west3-b,0.31336,0.10666
@@ -8016,6 +8023,7 @@ c4-highmem-48-lssd,48.0,372.0,,,,us-south1,us-south1-b,3.6912,0.76139
 c4-highmem-48-lssd,48.0,372.0,,,,us-west1,us-west1-a,3.12814,1.87232
 c4-highmem-48-lssd,48.0,372.0,,,,us-west1,us-west1-b,3.12814,1.87232
 c4-highmem-48-lssd,48.0,372.0,,,,us-west1,us-west1-c,3.12814,1.87232
+c4-highmem-48-lssd,48.0,372.0,,,,us-west2,us-west2-a,3.76033,1.1218
 c4-highmem-48-lssd,48.0,372.0,,,,us-west2,us-west2-c,3.76033,1.1218
 c4-highmem-48-lssd,48.0,372.0,,,,us-west3,us-west3-a,3.76033,1.27993
 c4-highmem-48-lssd,48.0,372.0,,,,us-west3,us-west3-b,3.76033,1.27993
@@ -8223,6 +8231,7 @@ c4-highmem-8-lssd,8.0,62.0,,,,us-south1,us-south1-b,0.6152,0.1269
 c4-highmem-8-lssd,8.0,62.0,,,,us-west1,us-west1-a,0.52136,0.31205
 c4-highmem-8-lssd,8.0,62.0,,,,us-west1,us-west1-b,0.52136,0.31205
 c4-highmem-8-lssd,8.0,62.0,,,,us-west1,us-west1-c,0.52136,0.31205
+c4-highmem-8-lssd,8.0,62.0,,,,us-west2,us-west2-a,0.62672,0.18697
 c4-highmem-8-lssd,8.0,62.0,,,,us-west2,us-west2-c,0.62672,0.18697
 c4-highmem-8-lssd,8.0,62.0,,,,us-west3,us-west3-a,0.62672,0.21332
 c4-highmem-8-lssd,8.0,62.0,,,,us-west3,us-west3-b,0.62672,0.21332
@@ -8430,6 +8439,7 @@ c4-highmem-96-lssd,96.0,744.0,,,,us-south1,us-south1-b,7.3824,1.52278
 c4-highmem-96-lssd,96.0,744.0,,,,us-west1,us-west1-a,6.25627,3.74465
 c4-highmem-96-lssd,96.0,744.0,,,,us-west1,us-west1-b,6.25627,3.74465
 c4-highmem-96-lssd,96.0,744.0,,,,us-west1,us-west1-c,6.25627,3.74465
+c4-highmem-96-lssd,96.0,744.0,,,,us-west2,us-west2-a,7.52067,2.24359
 c4-highmem-96-lssd,96.0,744.0,,,,us-west2,us-west2-c,7.52067,2.24359
 c4-highmem-96-lssd,96.0,744.0,,,,us-west3,us-west3-a,7.52067,2.55986
 c4-highmem-96-lssd,96.0,744.0,,,,us-west3,us-west3-b,7.52067,2.55986
@@ -8626,6 +8636,7 @@ c4-standard-144-lssd,144.0,540.0,,,,us-south1,us-south1-b,8.39702,1.73178
 c4-standard-144-lssd,144.0,540.0,,,,us-west1,us-west1-a,7.11612,4.25934
 c4-standard-144-lssd,144.0,540.0,,,,us-west1,us-west1-b,7.11612,4.25934
 c4-standard-144-lssd,144.0,540.0,,,,us-west1,us-west1-c,7.11612,4.25934
+c4-standard-144-lssd,144.0,540.0,,,,us-west2,us-west2-a,8.55429,2.5515
 c4-standard-144-lssd,144.0,540.0,,,,us-west2,us-west2-c,8.55429,2.5515
 c4-standard-144-lssd,144.0,540.0,,,,us-west3,us-west3-a,8.55429,2.91186
 c4-standard-144-lssd,144.0,540.0,,,,us-west3,us-west3-b,8.55429,2.91186
@@ -8832,6 +8843,7 @@ c4-standard-16-lssd,16.0,60.0,,,,us-south1,us-south1-b,0.933,0.19242
 c4-standard-16-lssd,16.0,60.0,,,,us-west1,us-west1-a,0.79068,0.47326
 c4-standard-16-lssd,16.0,60.0,,,,us-west1,us-west1-b,0.79068,0.47326
 c4-standard-16-lssd,16.0,60.0,,,,us-west1,us-west1-c,0.79068,0.47326
+c4-standard-16-lssd,16.0,60.0,,,,us-west2,us-west2-a,0.95048,0.2835
 c4-standard-16-lssd,16.0,60.0,,,,us-west2,us-west2-c,0.95048,0.2835
 c4-standard-16-lssd,16.0,60.0,,,,us-west3,us-west3-a,0.95048,0.32354
 c4-standard-16-lssd,16.0,60.0,,,,us-west3,us-west3-b,0.95048,0.32354
@@ -9038,6 +9050,7 @@ c4-standard-192-lssd,192.0,720.0,,,,us-south1,us-south1-b,11.19603,2.30904
 c4-standard-192-lssd,192.0,720.0,,,,us-west1,us-west1-a,9.48816,5.67912
 c4-standard-192-lssd,192.0,720.0,,,,us-west1,us-west1-b,9.48816,5.67912
 c4-standard-192-lssd,192.0,720.0,,,,us-west1,us-west1-c,9.48816,5.67912
+c4-standard-192-lssd,192.0,720.0,,,,us-west2,us-west2-a,11.40572,3.402
 c4-standard-192-lssd,192.0,720.0,,,,us-west2,us-west2-c,11.40572,3.402
 c4-standard-192-lssd,192.0,720.0,,,,us-west3,us-west3-a,11.40572,3.88248
 c4-standard-192-lssd,192.0,720.0,,,,us-west3,us-west3-b,11.40572,3.88248
@@ -9359,6 +9372,7 @@ c4-standard-24-lssd,24.0,90.0,,,,us-south1,us-south1-b,1.3995,0.28863
 c4-standard-24-lssd,24.0,90.0,,,,us-west1,us-west1-a,1.18602,0.70989
 c4-standard-24-lssd,24.0,90.0,,,,us-west1,us-west1-b,1.18602,0.70989
 c4-standard-24-lssd,24.0,90.0,,,,us-west1,us-west1-c,1.18602,0.70989
+c4-standard-24-lssd,24.0,90.0,,,,us-west2,us-west2-a,1.42571,0.42525
 c4-standard-24-lssd,24.0,90.0,,,,us-west2,us-west2-c,1.42571,0.42525
 c4-standard-24-lssd,24.0,90.0,,,,us-west3,us-west3-a,1.42571,0.48531
 c4-standard-24-lssd,24.0,90.0,,,,us-west3,us-west3-b,1.42571,0.48531
@@ -9555,6 +9569,7 @@ c4-standard-288-lssd,288.0,1080.0,,,,us-south1,us-south1-b,16.79404,3.46356
 c4-standard-288-lssd,288.0,1080.0,,,,us-west1,us-west1-a,14.23224,8.51868
 c4-standard-288-lssd,288.0,1080.0,,,,us-west1,us-west1-b,14.23224,8.51868
 c4-standard-288-lssd,288.0,1080.0,,,,us-west1,us-west1-c,14.23224,8.51868
+c4-standard-288-lssd,288.0,1080.0,,,,us-west2,us-west2-a,17.10858,5.103
 c4-standard-288-lssd,288.0,1080.0,,,,us-west2,us-west2-c,17.10858,5.103
 c4-standard-288-lssd,288.0,1080.0,,,,us-west3,us-west3-a,17.10858,5.82372
 c4-standard-288-lssd,288.0,1080.0,,,,us-west3,us-west3-b,17.10858,5.82372
@@ -9805,6 +9820,7 @@ c4-standard-32-lssd,32.0,120.0,,,,us-south1,us-south1-b,1.866,0.38484
 c4-standard-32-lssd,32.0,120.0,,,,us-west1,us-west1-a,1.58136,0.94652
 c4-standard-32-lssd,32.0,120.0,,,,us-west1,us-west1-b,1.58136,0.94652
 c4-standard-32-lssd,32.0,120.0,,,,us-west1,us-west1-c,1.58136,0.94652
+c4-standard-32-lssd,32.0,120.0,,,,us-west2,us-west2-a,1.90095,0.567
 c4-standard-32-lssd,32.0,120.0,,,,us-west2,us-west2-c,1.90095,0.567
 c4-standard-32-lssd,32.0,120.0,,,,us-west3,us-west3-a,1.90095,0.64708
 c4-standard-32-lssd,32.0,120.0,,,,us-west3,us-west3-b,1.90095,0.64708
@@ -10011,6 +10027,7 @@ c4-standard-4-lssd,4.0,15.0,,,,us-south1,us-south1-b,0.23325,0.0481
 c4-standard-4-lssd,4.0,15.0,,,,us-west1,us-west1-a,0.19767,0.11832
 c4-standard-4-lssd,4.0,15.0,,,,us-west1,us-west1-b,0.19767,0.11832
 c4-standard-4-lssd,4.0,15.0,,,,us-west1,us-west1-c,0.19767,0.11832
+c4-standard-4-lssd,4.0,15.0,,,,us-west2,us-west2-a,0.23762,0.07087
 c4-standard-4-lssd,4.0,15.0,,,,us-west2,us-west2-c,0.23762,0.07087
 c4-standard-4-lssd,4.0,15.0,,,,us-west3,us-west3-a,0.23762,0.08088
 c4-standard-4-lssd,4.0,15.0,,,,us-west3,us-west3-b,0.23762,0.08088
@@ -10217,6 +10234,7 @@ c4-standard-48-lssd,48.0,180.0,,,,us-south1,us-south1-b,2.79901,0.57726
 c4-standard-48-lssd,48.0,180.0,,,,us-west1,us-west1-a,2.37204,1.41978
 c4-standard-48-lssd,48.0,180.0,,,,us-west1,us-west1-b,2.37204,1.41978
 c4-standard-48-lssd,48.0,180.0,,,,us-west1,us-west1-c,2.37204,1.41978
+c4-standard-48-lssd,48.0,180.0,,,,us-west2,us-west2-a,2.85143,0.8505
 c4-standard-48-lssd,48.0,180.0,,,,us-west2,us-west2-c,2.85143,0.8505
 c4-standard-48-lssd,48.0,180.0,,,,us-west3,us-west3-a,2.85143,0.97062
 c4-standard-48-lssd,48.0,180.0,,,,us-west3,us-west3-b,2.85143,0.97062
@@ -10423,6 +10441,7 @@ c4-standard-8-lssd,8.0,30.0,,,,us-south1,us-south1-b,0.4665,0.09621
 c4-standard-8-lssd,8.0,30.0,,,,us-west1,us-west1-a,0.39534,0.23663
 c4-standard-8-lssd,8.0,30.0,,,,us-west1,us-west1-b,0.39534,0.23663
 c4-standard-8-lssd,8.0,30.0,,,,us-west1,us-west1-c,0.39534,0.23663
+c4-standard-8-lssd,8.0,30.0,,,,us-west2,us-west2-a,0.47524,0.14175
 c4-standard-8-lssd,8.0,30.0,,,,us-west2,us-west2-c,0.47524,0.14175
 c4-standard-8-lssd,8.0,30.0,,,,us-west3,us-west3-a,0.47524,0.16177
 c4-standard-8-lssd,8.0,30.0,,,,us-west3,us-west3-b,0.47524,0.16177
@@ -10629,6 +10648,7 @@ c4-standard-96-lssd,96.0,360.0,,,,us-south1,us-south1-b,5.59801,1.15452
 c4-standard-96-lssd,96.0,360.0,,,,us-west1,us-west1-a,4.74408,2.83956
 c4-standard-96-lssd,96.0,360.0,,,,us-west1,us-west1-b,4.74408,2.83956
 c4-standard-96-lssd,96.0,360.0,,,,us-west1,us-west1-c,4.74408,2.83956
+c4-standard-96-lssd,96.0,360.0,,,,us-west2,us-west2-a,5.70286,1.701
 c4-standard-96-lssd,96.0,360.0,,,,us-west2,us-west2-c,5.70286,1.701
 c4-standard-96-lssd,96.0,360.0,,,,us-west3,us-west3-a,5.70286,1.94124
 c4-standard-96-lssd,96.0,360.0,,,,us-west3,us-west3-b,5.70286,1.94124
