@@ -5,12 +5,12 @@ A100-40GB,['Modal']
 A100-80GB,"['AWS', 'Azure', 'GCP', 'Lambda', 'Modal', 'OCI', 'Paperspace', 'PrimeIntellect', 'RunPod', 'Shadeform', 'Verda', 'scp']"
 A100-80GB-SXM,['RunPod']
 A10G,['AWS']
-A40,['RunPod']
+A40,"['RunPod', 'Shadeform']"
 A4000,"['Paperspace', 'PrimeIntellect', 'Shadeform']"
 A5000,['Shadeform']
 A6000,"['Lambda', 'PrimeIntellect', 'Shadeform']"
 B200,"['AWS', 'GCP', 'Lambda', 'Modal', 'OCI', 'PrimeIntellect', 'RunPod', 'Verda', 'nebius']"
-B300,"['AWS', 'Modal', 'OCI', 'Shadeform', 'Verda', 'nebius']"
+B300,"['AWS', 'Modal', 'OCI', 'Verda', 'nebius']"
 GAUDI2,['Shadeform']
 GB200,['OCI']
 GB300,['OCI']
@@ -20,7 +20,7 @@ H100-MEGA,['GCP']
 H100-NVL,['RunPod']
 H100-NVLINK,['Fluidstack']
 H100-SXM,"['Cudo', 'RunPod']"
-H200,"['AWS', 'GCP', 'Mithril', 'Modal', 'OCI', 'PrimeIntellect', 'Shadeform', 'Vast', 'Verda', 'Yotta', 'nebius']"
+H200,"['AWS', 'GCP', 'Mithril', 'Modal', 'OCI', 'PrimeIntellect', 'Vast', 'Verda', 'Yotta', 'nebius']"
 H200-SXM,['RunPod']
 Inferentia,['AWS']
 Inferentia2,['AWS']
@@ -38,7 +38,6 @@ P4000,['Paperspace']
 PRO-6000-MIG-24GB,['RunPod']
 RTX PRO 4500,['AWS']
 RTX-6000-Ada,['Verda']
-RTX-A6000,['Verda']
 RTX-PRO-6000,"['Modal', 'Verda']"
 RTX2000-Ada,['RunPod']
 RTX3060,['Vast']
@@ -58,7 +57,7 @@ RTXA4500,['RunPod']
 RTXA5000,"['RunPod', 'Vast']"
 RTXA6000,"['RunPod', 'Seeweb', 'Vast']"
 RTXPRO4500,['RunPod']
-RTXPRO6000,"['AWS', 'GCP', 'OCI', 'RunPod', 'Yotta']"
+RTXPRO6000,"['AWS', 'GCP', 'OCI', 'RunPod', 'Shadeform', 'Yotta']"
 RTXPRO6000-WK,['RunPod']
 RTXPRO6000WS,['Vast']
 Radeon MI25,['Azure']
