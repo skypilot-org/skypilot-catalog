@@ -15573,6 +15573,7 @@ g2-standard-96,96.0,384.0,,,,us-west4,us-west4-a,3.96796,2.37427
 g2-standard-96,96.0,384.0,,,,us-west4,us-west4-c,3.96796,2.37427
 g4-standard-12,12.0,45.0,,,,asia-east1,asia-east1-a,1.10639,0.48598
 g4-standard-12,12.0,45.0,,,,asia-northeast1,asia-northeast1-b,1.10639,0.39981
+g4-standard-12,12.0,45.0,,,,asia-northeast3,asia-northeast3-a,1.10639,0.46299
 g4-standard-12,12.0,45.0,,,,asia-south1,asia-south1-c,1.10631,0.48438
 g4-standard-12,12.0,45.0,,,,asia-south2,asia-south2-a,1.10639,0.41002
 g4-standard-12,12.0,45.0,,,,asia-south2,asia-south2-c,1.10639,0.41002
@@ -15619,6 +15620,7 @@ g4-standard-12,12.0,45.0,,,,us-west4,us-west4-b,0.93618,0.42
 g4-standard-12,12.0,45.0,,,,us-west4,us-west4-c,0.93618,0.42
 g4-standard-192,192.0,720.0,,,,asia-east1,asia-east1-a,17.70226,7.77576
 g4-standard-192,192.0,720.0,,,,asia-northeast1,asia-northeast1-b,17.70226,6.39696
+g4-standard-192,192.0,720.0,,,,asia-northeast3,asia-northeast3-a,17.70226,7.40784
 g4-standard-192,192.0,720.0,,,,asia-south1,asia-south1-c,17.70096,7.75008
 g4-standard-192,192.0,720.0,,,,asia-south2,asia-south2-a,17.70226,6.5604
 g4-standard-192,192.0,720.0,,,,asia-south2,asia-south2-c,17.70226,6.5604
@@ -15666,6 +15668,7 @@ g4-standard-192,192.0,720.0,,,,us-west4,us-west4-b,14.97883,6.72
 g4-standard-192,192.0,720.0,,,,us-west4,us-west4-c,14.97883,6.72
 g4-standard-24,24.0,90.0,,,,asia-east1,asia-east1-a,2.21278,0.97197
 g4-standard-24,24.0,90.0,,,,asia-northeast1,asia-northeast1-b,2.21278,0.79962
+g4-standard-24,24.0,90.0,,,,asia-northeast3,asia-northeast3-a,2.21278,0.92598
 g4-standard-24,24.0,90.0,,,,asia-south1,asia-south1-c,2.21262,0.96876
 g4-standard-24,24.0,90.0,,,,asia-south2,asia-south2-a,2.21278,0.82005
 g4-standard-24,24.0,90.0,,,,asia-south2,asia-south2-c,2.21278,0.82005
@@ -15712,6 +15715,7 @@ g4-standard-24,24.0,90.0,,,,us-west4,us-west4-b,1.87235,0.84
 g4-standard-24,24.0,90.0,,,,us-west4,us-west4-c,1.87235,0.84
 g4-standard-384,384.0,1440.0,,,,asia-east1,asia-east1-a,35.40451,15.55152
 g4-standard-384,384.0,1440.0,,,,asia-northeast1,asia-northeast1-b,35.40451,12.79392
+g4-standard-384,384.0,1440.0,,,,asia-northeast3,asia-northeast3-a,35.40451,14.81568
 g4-standard-384,384.0,1440.0,,,,asia-south1,asia-south1-c,35.40192,15.50016
 g4-standard-384,384.0,1440.0,,,,asia-south2,asia-south2-a,35.40451,13.1208
 g4-standard-384,384.0,1440.0,,,,asia-south2,asia-south2-c,35.40451,13.1208
@@ -15759,6 +15763,7 @@ g4-standard-384,384.0,1440.0,,,,us-west4,us-west4-b,29.95766,13.44
 g4-standard-384,384.0,1440.0,,,,us-west4,us-west4-c,29.95766,13.44
 g4-standard-48,48.0,180.0,,,,asia-east1,asia-east1-a,4.42556,1.94394
 g4-standard-48,48.0,180.0,,,,asia-northeast1,asia-northeast1-b,4.42556,1.59924
+g4-standard-48,48.0,180.0,,,,asia-northeast3,asia-northeast3-a,4.42556,1.85196
 g4-standard-48,48.0,180.0,,,,asia-south1,asia-south1-c,4.42524,1.93752
 g4-standard-48,48.0,180.0,,,,asia-south2,asia-south2-a,4.42556,1.6401
 g4-standard-48,48.0,180.0,,,,asia-south2,asia-south2-c,4.42556,1.6401
@@ -15806,6 +15811,7 @@ g4-standard-48,48.0,180.0,,,,us-west4,us-west4-b,3.74471,1.68
 g4-standard-48,48.0,180.0,,,,us-west4,us-west4-c,3.74471,1.68
 g4-standard-6,6.0,22.0,,,,asia-east1,asia-east1-a,0.54938,0.24131
 g4-standard-6,6.0,22.0,,,,asia-northeast1,asia-northeast1-b,0.54938,0.19852
+g4-standard-6,6.0,22.0,,,,asia-northeast3,asia-northeast3-a,0.54938,0.2299
 g4-standard-6,6.0,22.0,,,,asia-south1,asia-south1-c,0.54934,0.24052
 g4-standard-6,6.0,22.0,,,,asia-south2,asia-south2-a,0.54938,0.2036
 g4-standard-6,6.0,22.0,,,,asia-south2,asia-south2-c,0.54938,0.2036
@@ -15852,6 +15858,7 @@ g4-standard-6,6.0,22.0,,,,us-west4,us-west4-b,0.46486,0.20855
 g4-standard-6,6.0,22.0,,,,us-west4,us-west4-c,0.46486,0.20855
 g4-standard-96,96.0,360.0,,,,asia-east1,asia-east1-a,8.85113,3.88788
 g4-standard-96,96.0,360.0,,,,asia-northeast1,asia-northeast1-b,8.85113,3.19848
+g4-standard-96,96.0,360.0,,,,asia-northeast3,asia-northeast3-a,8.85113,3.70392
 g4-standard-96,96.0,360.0,,,,asia-south1,asia-south1-c,8.85048,3.87504
 g4-standard-96,96.0,360.0,,,,asia-south2,asia-south2-a,8.85113,3.2802
 g4-standard-96,96.0,360.0,,,,asia-south2,asia-south2-c,8.85113,3.2802
@@ -29916,6 +29923,7 @@ n4a-highcpu-1,1.0,2.0,,,,us-east1,us-east1-d,0.03248,0.01226
 n4a-highcpu-1,1.0,2.0,,,,us-east4,us-east4-a,0.03248,0.01948
 n4a-highcpu-1,1.0,2.0,,,,us-east4,us-east4-b,0.03248,0.01948
 n4a-highcpu-1,1.0,2.0,,,,us-east4,us-east4-c,0.03248,0.01948
+n4a-highcpu-1,1.0,2.0,,,,us-east5,us-east5-b,0.03248,0.01299
 n4a-highcpu-1,1.0,2.0,,,,us-west1,us-west1-a,0.03248,0.01226
 n4a-highcpu-1,1.0,2.0,,,,us-west1,us-west1-b,0.03248,0.01226
 n4a-highcpu-1,1.0,2.0,,,,us-west1,us-west1-c,0.03248,0.01226
@@ -29949,6 +29957,7 @@ n4a-highcpu-16,16.0,32.0,,,,us-east1,us-east1-d,0.51968,0.19619
 n4a-highcpu-16,16.0,32.0,,,,us-east4,us-east4-a,0.51968,0.31171
 n4a-highcpu-16,16.0,32.0,,,,us-east4,us-east4-b,0.51968,0.31171
 n4a-highcpu-16,16.0,32.0,,,,us-east4,us-east4-c,0.51968,0.31171
+n4a-highcpu-16,16.0,32.0,,,,us-east5,us-east5-b,0.51968,0.20787
 n4a-highcpu-16,16.0,32.0,,,,us-west1,us-west1-a,0.51968,0.19619
 n4a-highcpu-16,16.0,32.0,,,,us-west1,us-west1-b,0.51968,0.19619
 n4a-highcpu-16,16.0,32.0,,,,us-west1,us-west1-c,0.51968,0.19619
@@ -29982,6 +29991,7 @@ n4a-highcpu-2,2.0,4.0,,,,us-east1,us-east1-d,0.06496,0.02452
 n4a-highcpu-2,2.0,4.0,,,,us-east4,us-east4-a,0.06496,0.03896
 n4a-highcpu-2,2.0,4.0,,,,us-east4,us-east4-b,0.06496,0.03896
 n4a-highcpu-2,2.0,4.0,,,,us-east4,us-east4-c,0.06496,0.03896
+n4a-highcpu-2,2.0,4.0,,,,us-east5,us-east5-b,0.06496,0.02598
 n4a-highcpu-2,2.0,4.0,,,,us-west1,us-west1-a,0.06496,0.02452
 n4a-highcpu-2,2.0,4.0,,,,us-west1,us-west1-b,0.06496,0.02452
 n4a-highcpu-2,2.0,4.0,,,,us-west1,us-west1-c,0.06496,0.02452
@@ -30015,6 +30025,7 @@ n4a-highcpu-32,32.0,64.0,,,,us-east1,us-east1-d,1.03936,0.39238
 n4a-highcpu-32,32.0,64.0,,,,us-east4,us-east4-a,1.03936,0.62342
 n4a-highcpu-32,32.0,64.0,,,,us-east4,us-east4-b,1.03936,0.62342
 n4a-highcpu-32,32.0,64.0,,,,us-east4,us-east4-c,1.03936,0.62342
+n4a-highcpu-32,32.0,64.0,,,,us-east5,us-east5-b,1.03936,0.41574
 n4a-highcpu-32,32.0,64.0,,,,us-west1,us-west1-a,1.03936,0.39238
 n4a-highcpu-32,32.0,64.0,,,,us-west1,us-west1-b,1.03936,0.39238
 n4a-highcpu-32,32.0,64.0,,,,us-west1,us-west1-c,1.03936,0.39238
@@ -30048,6 +30059,7 @@ n4a-highcpu-4,4.0,8.0,,,,us-east1,us-east1-d,0.12992,0.04905
 n4a-highcpu-4,4.0,8.0,,,,us-east4,us-east4-a,0.12992,0.07793
 n4a-highcpu-4,4.0,8.0,,,,us-east4,us-east4-b,0.12992,0.07793
 n4a-highcpu-4,4.0,8.0,,,,us-east4,us-east4-c,0.12992,0.07793
+n4a-highcpu-4,4.0,8.0,,,,us-east5,us-east5-b,0.12992,0.05197
 n4a-highcpu-4,4.0,8.0,,,,us-west1,us-west1-a,0.12992,0.04905
 n4a-highcpu-4,4.0,8.0,,,,us-west1,us-west1-b,0.12992,0.04905
 n4a-highcpu-4,4.0,8.0,,,,us-west1,us-west1-c,0.12992,0.04905
@@ -30081,6 +30093,7 @@ n4a-highcpu-48,48.0,96.0,,,,us-east1,us-east1-d,1.55904,0.58858
 n4a-highcpu-48,48.0,96.0,,,,us-east4,us-east4-a,1.55904,0.93514
 n4a-highcpu-48,48.0,96.0,,,,us-east4,us-east4-b,1.55904,0.93514
 n4a-highcpu-48,48.0,96.0,,,,us-east4,us-east4-c,1.55904,0.93514
+n4a-highcpu-48,48.0,96.0,,,,us-east5,us-east5-b,1.55904,0.62362
 n4a-highcpu-48,48.0,96.0,,,,us-west1,us-west1-a,1.55904,0.58858
 n4a-highcpu-48,48.0,96.0,,,,us-west1,us-west1-b,1.55904,0.58858
 n4a-highcpu-48,48.0,96.0,,,,us-west1,us-west1-c,1.55904,0.58858
@@ -30114,6 +30127,7 @@ n4a-highcpu-64,64.0,128.0,,,,us-east1,us-east1-d,2.07872,0.78477
 n4a-highcpu-64,64.0,128.0,,,,us-east4,us-east4-a,2.07872,1.24685
 n4a-highcpu-64,64.0,128.0,,,,us-east4,us-east4-b,2.07872,1.24685
 n4a-highcpu-64,64.0,128.0,,,,us-east4,us-east4-c,2.07872,1.24685
+n4a-highcpu-64,64.0,128.0,,,,us-east5,us-east5-b,2.07872,0.83149
 n4a-highcpu-64,64.0,128.0,,,,us-west1,us-west1-a,2.07872,0.78477
 n4a-highcpu-64,64.0,128.0,,,,us-west1,us-west1-b,2.07872,0.78477
 n4a-highcpu-64,64.0,128.0,,,,us-west1,us-west1-c,2.07872,0.78477
@@ -30147,6 +30161,7 @@ n4a-highcpu-8,8.0,16.0,,,,us-east1,us-east1-d,0.25984,0.0981
 n4a-highcpu-8,8.0,16.0,,,,us-east4,us-east4-a,0.25984,0.15586
 n4a-highcpu-8,8.0,16.0,,,,us-east4,us-east4-b,0.25984,0.15586
 n4a-highcpu-8,8.0,16.0,,,,us-east4,us-east4-c,0.25984,0.15586
+n4a-highcpu-8,8.0,16.0,,,,us-east5,us-east5-b,0.25984,0.10394
 n4a-highcpu-8,8.0,16.0,,,,us-west1,us-west1-a,0.25984,0.0981
 n4a-highcpu-8,8.0,16.0,,,,us-west1,us-west1-b,0.25984,0.0981
 n4a-highcpu-8,8.0,16.0,,,,us-west1,us-west1-c,0.25984,0.0981
@@ -30180,6 +30195,7 @@ n4a-highmem-1,1.0,8.0,,,,us-east1,us-east1-d,0.05054,0.01908
 n4a-highmem-1,1.0,8.0,,,,us-east4,us-east4-a,0.05054,0.03032
 n4a-highmem-1,1.0,8.0,,,,us-east4,us-east4-b,0.05054,0.03032
 n4a-highmem-1,1.0,8.0,,,,us-east4,us-east4-c,0.05054,0.03032
+n4a-highmem-1,1.0,8.0,,,,us-east5,us-east5-b,0.05054,0.02022
 n4a-highmem-1,1.0,8.0,,,,us-west1,us-west1-a,0.05054,0.01908
 n4a-highmem-1,1.0,8.0,,,,us-west1,us-west1-b,0.05054,0.01908
 n4a-highmem-1,1.0,8.0,,,,us-west1,us-west1-c,0.05054,0.01908
@@ -30213,6 +30229,7 @@ n4a-highmem-16,16.0,128.0,,,,us-east1,us-east1-d,0.80864,0.30525
 n4a-highmem-16,16.0,128.0,,,,us-east4,us-east4-a,0.80864,0.48509
 n4a-highmem-16,16.0,128.0,,,,us-east4,us-east4-b,0.80864,0.48509
 n4a-highmem-16,16.0,128.0,,,,us-east4,us-east4-c,0.80864,0.48509
+n4a-highmem-16,16.0,128.0,,,,us-east5,us-east5-b,0.80864,0.32346
 n4a-highmem-16,16.0,128.0,,,,us-west1,us-west1-a,0.80864,0.30525
 n4a-highmem-16,16.0,128.0,,,,us-west1,us-west1-b,0.80864,0.30525
 n4a-highmem-16,16.0,128.0,,,,us-west1,us-west1-c,0.80864,0.30525
@@ -30246,6 +30263,7 @@ n4a-highmem-2,2.0,16.0,,,,us-east1,us-east1-d,0.10108,0.03816
 n4a-highmem-2,2.0,16.0,,,,us-east4,us-east4-a,0.10108,0.06064
 n4a-highmem-2,2.0,16.0,,,,us-east4,us-east4-b,0.10108,0.06064
 n4a-highmem-2,2.0,16.0,,,,us-east4,us-east4-c,0.10108,0.06064
+n4a-highmem-2,2.0,16.0,,,,us-east5,us-east5-b,0.10108,0.04043
 n4a-highmem-2,2.0,16.0,,,,us-west1,us-west1-a,0.10108,0.03816
 n4a-highmem-2,2.0,16.0,,,,us-west1,us-west1-b,0.10108,0.03816
 n4a-highmem-2,2.0,16.0,,,,us-west1,us-west1-c,0.10108,0.03816
@@ -30279,6 +30297,7 @@ n4a-highmem-32,32.0,256.0,,,,us-east1,us-east1-d,1.61728,0.6105
 n4a-highmem-32,32.0,256.0,,,,us-east4,us-east4-a,1.61728,0.97018
 n4a-highmem-32,32.0,256.0,,,,us-east4,us-east4-b,1.61728,0.97018
 n4a-highmem-32,32.0,256.0,,,,us-east4,us-east4-c,1.61728,0.97018
+n4a-highmem-32,32.0,256.0,,,,us-east5,us-east5-b,1.61728,0.64691
 n4a-highmem-32,32.0,256.0,,,,us-west1,us-west1-a,1.61728,0.6105
 n4a-highmem-32,32.0,256.0,,,,us-west1,us-west1-b,1.61728,0.6105
 n4a-highmem-32,32.0,256.0,,,,us-west1,us-west1-c,1.61728,0.6105
@@ -30312,6 +30331,7 @@ n4a-highmem-4,4.0,32.0,,,,us-east1,us-east1-d,0.20216,0.07631
 n4a-highmem-4,4.0,32.0,,,,us-east4,us-east4-a,0.20216,0.12127
 n4a-highmem-4,4.0,32.0,,,,us-east4,us-east4-b,0.20216,0.12127
 n4a-highmem-4,4.0,32.0,,,,us-east4,us-east4-c,0.20216,0.12127
+n4a-highmem-4,4.0,32.0,,,,us-east5,us-east5-b,0.20216,0.08086
 n4a-highmem-4,4.0,32.0,,,,us-west1,us-west1-a,0.20216,0.07631
 n4a-highmem-4,4.0,32.0,,,,us-west1,us-west1-b,0.20216,0.07631
 n4a-highmem-4,4.0,32.0,,,,us-west1,us-west1-c,0.20216,0.07631
@@ -30345,6 +30365,7 @@ n4a-highmem-48,48.0,384.0,,,,us-east1,us-east1-d,2.42592,0.91574
 n4a-highmem-48,48.0,384.0,,,,us-east4,us-east4-a,2.42592,1.45526
 n4a-highmem-48,48.0,384.0,,,,us-east4,us-east4-b,2.42592,1.45526
 n4a-highmem-48,48.0,384.0,,,,us-east4,us-east4-c,2.42592,1.45526
+n4a-highmem-48,48.0,384.0,,,,us-east5,us-east5-b,2.42592,0.97037
 n4a-highmem-48,48.0,384.0,,,,us-west1,us-west1-a,2.42592,0.91574
 n4a-highmem-48,48.0,384.0,,,,us-west1,us-west1-b,2.42592,0.91574
 n4a-highmem-48,48.0,384.0,,,,us-west1,us-west1-c,2.42592,0.91574
@@ -30378,6 +30399,7 @@ n4a-highmem-64,64.0,512.0,,,,us-east1,us-east1-d,3.23456,1.22099
 n4a-highmem-64,64.0,512.0,,,,us-east4,us-east4-a,3.23456,1.94035
 n4a-highmem-64,64.0,512.0,,,,us-east4,us-east4-b,3.23456,1.94035
 n4a-highmem-64,64.0,512.0,,,,us-east4,us-east4-c,3.23456,1.94035
+n4a-highmem-64,64.0,512.0,,,,us-east5,us-east5-b,3.23456,1.29382
 n4a-highmem-64,64.0,512.0,,,,us-west1,us-west1-a,3.23456,1.22099
 n4a-highmem-64,64.0,512.0,,,,us-west1,us-west1-b,3.23456,1.22099
 n4a-highmem-64,64.0,512.0,,,,us-west1,us-west1-c,3.23456,1.22099
@@ -30411,6 +30433,7 @@ n4a-highmem-8,8.0,64.0,,,,us-east1,us-east1-d,0.40432,0.15262
 n4a-highmem-8,8.0,64.0,,,,us-east4,us-east4-a,0.40432,0.24254
 n4a-highmem-8,8.0,64.0,,,,us-east4,us-east4-b,0.40432,0.24254
 n4a-highmem-8,8.0,64.0,,,,us-east4,us-east4-c,0.40432,0.24254
+n4a-highmem-8,8.0,64.0,,,,us-east5,us-east5-b,0.40432,0.16173
 n4a-highmem-8,8.0,64.0,,,,us-west1,us-west1-a,0.40432,0.15262
 n4a-highmem-8,8.0,64.0,,,,us-west1,us-west1-b,0.40432,0.15262
 n4a-highmem-8,8.0,64.0,,,,us-west1,us-west1-c,0.40432,0.15262
@@ -30444,6 +30467,7 @@ n4a-standard-1,1.0,4.0,,,,us-east1,us-east1-d,0.0385,0.01453
 n4a-standard-1,1.0,4.0,,,,us-east4,us-east4-a,0.0385,0.02309
 n4a-standard-1,1.0,4.0,,,,us-east4,us-east4-b,0.0385,0.02309
 n4a-standard-1,1.0,4.0,,,,us-east4,us-east4-c,0.0385,0.02309
+n4a-standard-1,1.0,4.0,,,,us-east5,us-east5-b,0.0385,0.0154
 n4a-standard-1,1.0,4.0,,,,us-west1,us-west1-a,0.0385,0.01453
 n4a-standard-1,1.0,4.0,,,,us-west1,us-west1-b,0.0385,0.01453
 n4a-standard-1,1.0,4.0,,,,us-west1,us-west1-c,0.0385,0.01453
@@ -30477,6 +30501,7 @@ n4a-standard-16,16.0,64.0,,,,us-east1,us-east1-d,0.616,0.23254
 n4a-standard-16,16.0,64.0,,,,us-east4,us-east4-a,0.616,0.3695
 n4a-standard-16,16.0,64.0,,,,us-east4,us-east4-b,0.616,0.3695
 n4a-standard-16,16.0,64.0,,,,us-east4,us-east4-c,0.616,0.3695
+n4a-standard-16,16.0,64.0,,,,us-east5,us-east5-b,0.616,0.2464
 n4a-standard-16,16.0,64.0,,,,us-west1,us-west1-a,0.616,0.23254
 n4a-standard-16,16.0,64.0,,,,us-west1,us-west1-b,0.616,0.23254
 n4a-standard-16,16.0,64.0,,,,us-west1,us-west1-c,0.616,0.23254
@@ -30510,6 +30535,7 @@ n4a-standard-2,2.0,8.0,,,,us-east1,us-east1-d,0.077,0.02907
 n4a-standard-2,2.0,8.0,,,,us-east4,us-east4-a,0.077,0.04619
 n4a-standard-2,2.0,8.0,,,,us-east4,us-east4-b,0.077,0.04619
 n4a-standard-2,2.0,8.0,,,,us-east4,us-east4-c,0.077,0.04619
+n4a-standard-2,2.0,8.0,,,,us-east5,us-east5-b,0.077,0.0308
 n4a-standard-2,2.0,8.0,,,,us-west1,us-west1-a,0.077,0.02907
 n4a-standard-2,2.0,8.0,,,,us-west1,us-west1-b,0.077,0.02907
 n4a-standard-2,2.0,8.0,,,,us-west1,us-west1-c,0.077,0.02907
@@ -30543,6 +30569,7 @@ n4a-standard-32,32.0,128.0,,,,us-east1,us-east1-d,1.232,0.46509
 n4a-standard-32,32.0,128.0,,,,us-east4,us-east4-a,1.232,0.73901
 n4a-standard-32,32.0,128.0,,,,us-east4,us-east4-b,1.232,0.73901
 n4a-standard-32,32.0,128.0,,,,us-east4,us-east4-c,1.232,0.73901
+n4a-standard-32,32.0,128.0,,,,us-east5,us-east5-b,1.232,0.4928
 n4a-standard-32,32.0,128.0,,,,us-west1,us-west1-a,1.232,0.46509
 n4a-standard-32,32.0,128.0,,,,us-west1,us-west1-b,1.232,0.46509
 n4a-standard-32,32.0,128.0,,,,us-west1,us-west1-c,1.232,0.46509
@@ -30576,6 +30603,7 @@ n4a-standard-4,4.0,16.0,,,,us-east1,us-east1-d,0.154,0.05814
 n4a-standard-4,4.0,16.0,,,,us-east4,us-east4-a,0.154,0.09238
 n4a-standard-4,4.0,16.0,,,,us-east4,us-east4-b,0.154,0.09238
 n4a-standard-4,4.0,16.0,,,,us-east4,us-east4-c,0.154,0.09238
+n4a-standard-4,4.0,16.0,,,,us-east5,us-east5-b,0.154,0.0616
 n4a-standard-4,4.0,16.0,,,,us-west1,us-west1-a,0.154,0.05814
 n4a-standard-4,4.0,16.0,,,,us-west1,us-west1-b,0.154,0.05814
 n4a-standard-4,4.0,16.0,,,,us-west1,us-west1-c,0.154,0.05814
@@ -30609,6 +30637,7 @@ n4a-standard-48,48.0,192.0,,,,us-east1,us-east1-d,1.848,0.69763
 n4a-standard-48,48.0,192.0,,,,us-east4,us-east4-a,1.848,1.10851
 n4a-standard-48,48.0,192.0,,,,us-east4,us-east4-b,1.848,1.10851
 n4a-standard-48,48.0,192.0,,,,us-east4,us-east4-c,1.848,1.10851
+n4a-standard-48,48.0,192.0,,,,us-east5,us-east5-b,1.848,0.7392
 n4a-standard-48,48.0,192.0,,,,us-west1,us-west1-a,1.848,0.69763
 n4a-standard-48,48.0,192.0,,,,us-west1,us-west1-b,1.848,0.69763
 n4a-standard-48,48.0,192.0,,,,us-west1,us-west1-c,1.848,0.69763
@@ -30642,6 +30671,7 @@ n4a-standard-64,64.0,256.0,,,,us-east1,us-east1-d,2.464,0.93018
 n4a-standard-64,64.0,256.0,,,,us-east4,us-east4-a,2.464,1.47802
 n4a-standard-64,64.0,256.0,,,,us-east4,us-east4-b,2.464,1.47802
 n4a-standard-64,64.0,256.0,,,,us-east4,us-east4-c,2.464,1.47802
+n4a-standard-64,64.0,256.0,,,,us-east5,us-east5-b,2.464,0.9856
 n4a-standard-64,64.0,256.0,,,,us-west1,us-west1-a,2.464,0.93018
 n4a-standard-64,64.0,256.0,,,,us-west1,us-west1-b,2.464,0.93018
 n4a-standard-64,64.0,256.0,,,,us-west1,us-west1-c,2.464,0.93018
@@ -30675,6 +30705,7 @@ n4a-standard-8,8.0,32.0,,,,us-east1,us-east1-d,0.308,0.11627
 n4a-standard-8,8.0,32.0,,,,us-east4,us-east4-a,0.308,0.18475
 n4a-standard-8,8.0,32.0,,,,us-east4,us-east4-b,0.308,0.18475
 n4a-standard-8,8.0,32.0,,,,us-east4,us-east4-c,0.308,0.18475
+n4a-standard-8,8.0,32.0,,,,us-east5,us-east5-b,0.308,0.1232
 n4a-standard-8,8.0,32.0,,,,us-west1,us-west1-a,0.308,0.11627
 n4a-standard-8,8.0,32.0,,,,us-west1,us-west1-b,0.308,0.11627
 n4a-standard-8,8.0,32.0,,,,us-west1,us-west1-c,0.308,0.11627
@@ -34076,6 +34107,7 @@ z3-highmem-88-standardlssd,88.0,704.0,,,,us-west1,us-west1-b,9.0548,5.33122
 ,,,RTXPRO6000,1,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 98304}}]},asia-east1,asia-east1-a,1.42434,0.6549
 ,,,RTXPRO6000,1,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 98304}}]},asia-east1,asia-east1-b,1.42434,0.6549
 ,,,RTXPRO6000,1,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 98304}}]},asia-northeast1,asia-northeast1-b,1.42434,0.5142
+,,,RTXPRO6000,1,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 98304}}]},asia-northeast3,asia-northeast3-a,1.42434,0.5954
 ,,,RTXPRO6000,1,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 98304}}]},asia-south1,asia-south1-c,1.42435,0.6564
 ,,,RTXPRO6000,1,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 98304}}]},asia-south2,asia-south2-a,1.42434,0.691
 ,,,RTXPRO6000,1,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 98304}}]},asia-south2,asia-south2-c,1.42434,0.691
@@ -34124,6 +34156,7 @@ z3-highmem-88-standardlssd,88.0,704.0,,,,us-west1,us-west1-b,9.0548,5.33122
 ,,,RTXPRO6000,2,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 98304}}]},asia-east1,asia-east1-a,2.84869,1.3098
 ,,,RTXPRO6000,2,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 98304}}]},asia-east1,asia-east1-b,2.84869,1.3098
 ,,,RTXPRO6000,2,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 98304}}]},asia-northeast1,asia-northeast1-b,2.84869,1.0284
+,,,RTXPRO6000,2,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 98304}}]},asia-northeast3,asia-northeast3-a,2.84869,1.1908
 ,,,RTXPRO6000,2,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 98304}}]},asia-south1,asia-south1-c,2.8487,1.3128
 ,,,RTXPRO6000,2,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 98304}}]},asia-south2,asia-south2-a,2.84869,1.382
 ,,,RTXPRO6000,2,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 98304}}]},asia-south2,asia-south2-c,2.84869,1.382
@@ -34172,6 +34205,7 @@ z3-highmem-88-standardlssd,88.0,704.0,,,,us-west1,us-west1-b,9.0548,5.33122
 ,,,RTXPRO6000,4,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 98304}}]},asia-east1,asia-east1-a,5.69738,2.6196
 ,,,RTXPRO6000,4,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 98304}}]},asia-east1,asia-east1-b,5.69738,2.6196
 ,,,RTXPRO6000,4,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 98304}}]},asia-northeast1,asia-northeast1-b,5.69738,2.0568
+,,,RTXPRO6000,4,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 98304}}]},asia-northeast3,asia-northeast3-a,5.69738,2.3816
 ,,,RTXPRO6000,4,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 98304}}]},asia-south1,asia-south1-c,5.6974,2.6256
 ,,,RTXPRO6000,4,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 98304}}]},asia-south2,asia-south2-a,5.69738,2.764
 ,,,RTXPRO6000,4,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 98304}}]},asia-south2,asia-south2-c,5.69738,2.764
@@ -34220,6 +34254,7 @@ z3-highmem-88-standardlssd,88.0,704.0,,,,us-west1,us-west1-b,9.0548,5.33122
 ,,,RTXPRO6000,8,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 98304}}]},asia-east1,asia-east1-a,11.39476,5.2392
 ,,,RTXPRO6000,8,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 98304}}]},asia-east1,asia-east1-b,11.39476,5.2392
 ,,,RTXPRO6000,8,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 98304}}]},asia-northeast1,asia-northeast1-b,11.39476,4.1136
+,,,RTXPRO6000,8,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 98304}}]},asia-northeast3,asia-northeast3-a,11.39476,4.7632
 ,,,RTXPRO6000,8,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 98304}}]},asia-south1,asia-south1-c,11.3948,5.2512
 ,,,RTXPRO6000,8,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 98304}}]},asia-south2,asia-south2-a,11.39476,5.528
 ,,,RTXPRO6000,8,{'Gpus': [{'MemoryInfo': {'SizeInMiB': 98304}}]},asia-south2,asia-south2-c,11.39476,5.528
