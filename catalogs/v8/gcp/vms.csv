@@ -794,6 +794,8 @@ c2d-highcpu-112,112.0,224.0,,,,australia-southeast1,australia-southeast1-a,5.958
 c2d-highcpu-112,112.0,224.0,,,,australia-southeast2,australia-southeast2-a,5.95862,1.17578
 c2d-highcpu-112,112.0,224.0,,,,europe-central2,europe-central2-a,5.08166,1.29965
 c2d-highcpu-112,112.0,224.0,,,,europe-central2,europe-central2-b,5.08166,1.29965
+c2d-highcpu-112,112.0,224.0,,,,europe-north2,europe-north2-a,4.40778,1.76312
+c2d-highcpu-112,112.0,224.0,,,,europe-north2,europe-north2-b,4.40778,1.76312
 c2d-highcpu-112,112.0,224.0,,,,europe-southwest1,europe-southwest1-b,4.95349,1.21722
 c2d-highcpu-112,112.0,224.0,,,,europe-west1,europe-west1-b,4.62213,0.67558
 c2d-highcpu-112,112.0,224.0,,,,europe-west1,europe-west1-c,4.62213,0.67558
@@ -864,6 +866,8 @@ c2d-highcpu-16,16.0,32.0,,,,australia-southeast1,australia-southeast1-a,0.85123,
 c2d-highcpu-16,16.0,32.0,,,,australia-southeast2,australia-southeast2-a,0.85123,0.16797
 c2d-highcpu-16,16.0,32.0,,,,europe-central2,europe-central2-a,0.72595,0.18566
 c2d-highcpu-16,16.0,32.0,,,,europe-central2,europe-central2-b,0.72595,0.18566
+c2d-highcpu-16,16.0,32.0,,,,europe-north2,europe-north2-a,0.62968,0.25187
+c2d-highcpu-16,16.0,32.0,,,,europe-north2,europe-north2-b,0.62968,0.25187
 c2d-highcpu-16,16.0,32.0,,,,europe-southwest1,europe-southwest1-b,0.70764,0.17389
 c2d-highcpu-16,16.0,32.0,,,,europe-west1,europe-west1-b,0.6603,0.09651
 c2d-highcpu-16,16.0,32.0,,,,europe-west1,europe-west1-c,0.6603,0.09651
@@ -934,6 +938,8 @@ c2d-highcpu-2,2.0,4.0,,,,australia-southeast1,australia-southeast1-a,0.1064,0.00
 c2d-highcpu-2,2.0,4.0,,,,australia-southeast2,australia-southeast2-a,0.1064,0.021
 c2d-highcpu-2,2.0,4.0,,,,europe-central2,europe-central2-a,0.09074,0.02321
 c2d-highcpu-2,2.0,4.0,,,,europe-central2,europe-central2-b,0.09074,0.02321
+c2d-highcpu-2,2.0,4.0,,,,europe-north2,europe-north2-a,0.07871,0.03148
+c2d-highcpu-2,2.0,4.0,,,,europe-north2,europe-north2-b,0.07871,0.03148
 c2d-highcpu-2,2.0,4.0,,,,europe-southwest1,europe-southwest1-b,0.08846,0.02174
 c2d-highcpu-2,2.0,4.0,,,,europe-west1,europe-west1-b,0.08254,0.01206
 c2d-highcpu-2,2.0,4.0,,,,europe-west1,europe-west1-c,0.08254,0.01206
@@ -1004,6 +1010,8 @@ c2d-highcpu-32,32.0,64.0,,,,australia-southeast1,australia-southeast1-a,1.70246,
 c2d-highcpu-32,32.0,64.0,,,,australia-southeast2,australia-southeast2-a,1.70246,0.33594
 c2d-highcpu-32,32.0,64.0,,,,europe-central2,europe-central2-a,1.4519,0.37133
 c2d-highcpu-32,32.0,64.0,,,,europe-central2,europe-central2-b,1.4519,0.37133
+c2d-highcpu-32,32.0,64.0,,,,europe-north2,europe-north2-a,1.25937,0.50375
+c2d-highcpu-32,32.0,64.0,,,,europe-north2,europe-north2-b,1.25937,0.50375
 c2d-highcpu-32,32.0,64.0,,,,europe-southwest1,europe-southwest1-b,1.41528,0.34778
 c2d-highcpu-32,32.0,64.0,,,,europe-west1,europe-west1-b,1.32061,0.19302
 c2d-highcpu-32,32.0,64.0,,,,europe-west1,europe-west1-c,1.32061,0.19302
@@ -1074,6 +1082,8 @@ c2d-highcpu-4,4.0,8.0,,,,australia-southeast1,australia-southeast1-a,0.21281,0.0
 c2d-highcpu-4,4.0,8.0,,,,australia-southeast2,australia-southeast2-a,0.21281,0.04199
 c2d-highcpu-4,4.0,8.0,,,,europe-central2,europe-central2-a,0.18149,0.04642
 c2d-highcpu-4,4.0,8.0,,,,europe-central2,europe-central2-b,0.18149,0.04642
+c2d-highcpu-4,4.0,8.0,,,,europe-north2,europe-north2-a,0.15742,0.06297
+c2d-highcpu-4,4.0,8.0,,,,europe-north2,europe-north2-b,0.15742,0.06297
 c2d-highcpu-4,4.0,8.0,,,,europe-southwest1,europe-southwest1-b,0.17691,0.04347
 c2d-highcpu-4,4.0,8.0,,,,europe-west1,europe-west1-b,0.16508,0.02413
 c2d-highcpu-4,4.0,8.0,,,,europe-west1,europe-west1-c,0.16508,0.02413
@@ -1144,6 +1154,8 @@ c2d-highcpu-56,56.0,112.0,,,,australia-southeast1,australia-southeast1-a,2.97931
 c2d-highcpu-56,56.0,112.0,,,,australia-southeast2,australia-southeast2-a,2.97931,0.58789
 c2d-highcpu-56,56.0,112.0,,,,europe-central2,europe-central2-a,2.54083,0.64982
 c2d-highcpu-56,56.0,112.0,,,,europe-central2,europe-central2-b,2.54083,0.64982
+c2d-highcpu-56,56.0,112.0,,,,europe-north2,europe-north2-a,2.20389,0.88156
+c2d-highcpu-56,56.0,112.0,,,,europe-north2,europe-north2-b,2.20389,0.88156
 c2d-highcpu-56,56.0,112.0,,,,europe-southwest1,europe-southwest1-b,2.47674,0.60861
 c2d-highcpu-56,56.0,112.0,,,,europe-west1,europe-west1-b,2.31106,0.33779
 c2d-highcpu-56,56.0,112.0,,,,europe-west1,europe-west1-c,2.31106,0.33779
@@ -1214,6 +1226,8 @@ c2d-highcpu-8,8.0,16.0,,,,australia-southeast1,australia-southeast1-a,0.42562,0.
 c2d-highcpu-8,8.0,16.0,,,,australia-southeast2,australia-southeast2-a,0.42562,0.08398
 c2d-highcpu-8,8.0,16.0,,,,europe-central2,europe-central2-a,0.36298,0.09283
 c2d-highcpu-8,8.0,16.0,,,,europe-central2,europe-central2-b,0.36298,0.09283
+c2d-highcpu-8,8.0,16.0,,,,europe-north2,europe-north2-a,0.31484,0.12594
+c2d-highcpu-8,8.0,16.0,,,,europe-north2,europe-north2-b,0.31484,0.12594
 c2d-highcpu-8,8.0,16.0,,,,europe-southwest1,europe-southwest1-b,0.35382,0.08694
 c2d-highcpu-8,8.0,16.0,,,,europe-west1,europe-west1-b,0.33015,0.04826
 c2d-highcpu-8,8.0,16.0,,,,europe-west1,europe-west1-c,0.33015,0.04826
@@ -1284,6 +1298,8 @@ c2d-highmem-112,112.0,896.0,,,,australia-southeast1,australia-southeast1-a,9.734
 c2d-highmem-112,112.0,896.0,,,,australia-southeast2,australia-southeast2-a,9.73459,1.92102
 c2d-highmem-112,112.0,896.0,,,,europe-central2,europe-central2-a,8.30726,2.12419
 c2d-highmem-112,112.0,896.0,,,,europe-central2,europe-central2-b,8.30726,2.12419
+c2d-highmem-112,112.0,896.0,,,,europe-north2,europe-north2-a,7.20129,2.88052
+c2d-highmem-112,112.0,896.0,,,,europe-north2,europe-north2-b,7.20129,2.88052
 c2d-highmem-112,112.0,896.0,,,,europe-southwest1,europe-southwest1-b,8.09282,1.98934
 c2d-highmem-112,112.0,896.0,,,,europe-west1,europe-west1-b,7.55138,1.10298
 c2d-highmem-112,112.0,896.0,,,,europe-west1,europe-west1-c,7.55138,1.10298
@@ -1354,6 +1370,8 @@ c2d-highmem-16,16.0,128.0,,,,australia-southeast1,australia-southeast1-a,1.39066
 c2d-highmem-16,16.0,128.0,,,,australia-southeast2,australia-southeast2-a,1.39066,0.27443
 c2d-highmem-16,16.0,128.0,,,,europe-central2,europe-central2-a,1.18675,0.30346
 c2d-highmem-16,16.0,128.0,,,,europe-central2,europe-central2-b,1.18675,0.30346
+c2d-highmem-16,16.0,128.0,,,,europe-north2,europe-north2-a,1.02876,0.4115
+c2d-highmem-16,16.0,128.0,,,,europe-north2,europe-north2-b,1.02876,0.4115
 c2d-highmem-16,16.0,128.0,,,,europe-southwest1,europe-southwest1-b,1.15612,0.28419
 c2d-highmem-16,16.0,128.0,,,,europe-west1,europe-west1-b,1.07877,0.15757
 c2d-highmem-16,16.0,128.0,,,,europe-west1,europe-west1-c,1.07877,0.15757
@@ -1424,6 +1442,8 @@ c2d-highmem-2,2.0,16.0,,,,australia-southeast1,australia-southeast1-a,0.17383,0.
 c2d-highmem-2,2.0,16.0,,,,australia-southeast2,australia-southeast2-a,0.17383,0.0343
 c2d-highmem-2,2.0,16.0,,,,europe-central2,europe-central2-a,0.14834,0.03793
 c2d-highmem-2,2.0,16.0,,,,europe-central2,europe-central2-b,0.14834,0.03793
+c2d-highmem-2,2.0,16.0,,,,europe-north2,europe-north2-a,0.12859,0.05144
+c2d-highmem-2,2.0,16.0,,,,europe-north2,europe-north2-b,0.12859,0.05144
 c2d-highmem-2,2.0,16.0,,,,europe-southwest1,europe-southwest1-b,0.14451,0.03552
 c2d-highmem-2,2.0,16.0,,,,europe-west1,europe-west1-b,0.13485,0.0197
 c2d-highmem-2,2.0,16.0,,,,europe-west1,europe-west1-c,0.13485,0.0197
@@ -1494,6 +1514,8 @@ c2d-highmem-32,32.0,256.0,,,,australia-southeast1,australia-southeast1-a,2.78131
 c2d-highmem-32,32.0,256.0,,,,australia-southeast2,australia-southeast2-a,2.78131,0.54886
 c2d-highmem-32,32.0,256.0,,,,europe-central2,europe-central2-a,2.3735,0.60691
 c2d-highmem-32,32.0,256.0,,,,europe-central2,europe-central2-b,2.3735,0.60691
+c2d-highmem-32,32.0,256.0,,,,europe-north2,europe-north2-a,2.05751,0.823
+c2d-highmem-32,32.0,256.0,,,,europe-north2,europe-north2-b,2.05751,0.823
 c2d-highmem-32,32.0,256.0,,,,europe-southwest1,europe-southwest1-b,2.31223,0.56838
 c2d-highmem-32,32.0,256.0,,,,europe-west1,europe-west1-b,2.15754,0.31514
 c2d-highmem-32,32.0,256.0,,,,europe-west1,europe-west1-c,2.15754,0.31514
@@ -1564,6 +1586,8 @@ c2d-highmem-4,4.0,32.0,,,,australia-southeast1,australia-southeast1-a,0.34766,0.
 c2d-highmem-4,4.0,32.0,,,,australia-southeast2,australia-southeast2-a,0.34766,0.06861
 c2d-highmem-4,4.0,32.0,,,,europe-central2,europe-central2-a,0.29669,0.07586
 c2d-highmem-4,4.0,32.0,,,,europe-central2,europe-central2-b,0.29669,0.07586
+c2d-highmem-4,4.0,32.0,,,,europe-north2,europe-north2-a,0.25719,0.10288
+c2d-highmem-4,4.0,32.0,,,,europe-north2,europe-north2-b,0.25719,0.10288
 c2d-highmem-4,4.0,32.0,,,,europe-southwest1,europe-southwest1-b,0.28903,0.07105
 c2d-highmem-4,4.0,32.0,,,,europe-west1,europe-west1-b,0.26969,0.03939
 c2d-highmem-4,4.0,32.0,,,,europe-west1,europe-west1-c,0.26969,0.03939
@@ -1634,6 +1658,8 @@ c2d-highmem-56,56.0,448.0,,,,australia-southeast1,australia-southeast1-a,4.8673,
 c2d-highmem-56,56.0,448.0,,,,australia-southeast2,australia-southeast2-a,4.8673,0.96051
 c2d-highmem-56,56.0,448.0,,,,europe-central2,europe-central2-a,4.15363,1.0621
 c2d-highmem-56,56.0,448.0,,,,europe-central2,europe-central2-b,4.15363,1.0621
+c2d-highmem-56,56.0,448.0,,,,europe-north2,europe-north2-a,3.60064,1.44026
+c2d-highmem-56,56.0,448.0,,,,europe-north2,europe-north2-b,3.60064,1.44026
 c2d-highmem-56,56.0,448.0,,,,europe-southwest1,europe-southwest1-b,4.04641,0.99467
 c2d-highmem-56,56.0,448.0,,,,europe-west1,europe-west1-b,3.77569,0.55149
 c2d-highmem-56,56.0,448.0,,,,europe-west1,europe-west1-c,3.77569,0.55149
@@ -1704,6 +1730,8 @@ c2d-highmem-8,8.0,64.0,,,,australia-southeast1,australia-southeast1-a,0.69533,0.
 c2d-highmem-8,8.0,64.0,,,,australia-southeast2,australia-southeast2-a,0.69533,0.13722
 c2d-highmem-8,8.0,64.0,,,,europe-central2,europe-central2-a,0.59338,0.15173
 c2d-highmem-8,8.0,64.0,,,,europe-central2,europe-central2-b,0.59338,0.15173
+c2d-highmem-8,8.0,64.0,,,,europe-north2,europe-north2-a,0.51438,0.20575
+c2d-highmem-8,8.0,64.0,,,,europe-north2,europe-north2-b,0.51438,0.20575
 c2d-highmem-8,8.0,64.0,,,,europe-southwest1,europe-southwest1-b,0.57806,0.1421
 c2d-highmem-8,8.0,64.0,,,,europe-west1,europe-west1-b,0.53938,0.07878
 c2d-highmem-8,8.0,64.0,,,,europe-west1,europe-west1-c,0.53938,0.07878
@@ -1774,6 +1802,8 @@ c2d-standard-112,112.0,448.0,,,,australia-southeast1,australia-southeast1-a,7.21
 c2d-standard-112,112.0,448.0,,,,australia-southeast2,australia-southeast2-a,7.21728,1.42419
 c2d-standard-112,112.0,448.0,,,,europe-central2,europe-central2-a,6.15686,1.5745
 c2d-standard-112,112.0,448.0,,,,europe-central2,europe-central2-b,6.15686,1.5745
+c2d-standard-112,112.0,448.0,,,,europe-north2,europe-north2-a,5.33895,2.13558
+c2d-standard-112,112.0,448.0,,,,europe-north2,europe-north2-b,5.33895,2.13558
 c2d-standard-112,112.0,448.0,,,,europe-southwest1,europe-southwest1-b,5.99993,1.47459
 c2d-standard-112,112.0,448.0,,,,europe-west1,europe-west1-b,5.59854,0.81805
 c2d-standard-112,112.0,448.0,,,,europe-west1,europe-west1-c,5.59854,0.81805
@@ -1844,6 +1874,8 @@ c2d-standard-16,16.0,64.0,,,,australia-southeast1,australia-southeast1-a,1.03104
 c2d-standard-16,16.0,64.0,,,,australia-southeast2,australia-southeast2-a,1.03104,0.20346
 c2d-standard-16,16.0,64.0,,,,europe-central2,europe-central2-a,0.87955,0.22493
 c2d-standard-16,16.0,64.0,,,,europe-central2,europe-central2-b,0.87955,0.22493
+c2d-standard-16,16.0,64.0,,,,europe-north2,europe-north2-a,0.76271,0.30508
+c2d-standard-16,16.0,64.0,,,,europe-north2,europe-north2-b,0.76271,0.30508
 c2d-standard-16,16.0,64.0,,,,europe-southwest1,europe-southwest1-b,0.85713,0.21066
 c2d-standard-16,16.0,64.0,,,,europe-west1,europe-west1-b,0.79979,0.11686
 c2d-standard-16,16.0,64.0,,,,europe-west1,europe-west1-c,0.79979,0.11686
@@ -1914,6 +1946,8 @@ c2d-standard-2,2.0,8.0,,,,australia-southeast1,australia-southeast1-a,0.12888,0.
 c2d-standard-2,2.0,8.0,,,,australia-southeast2,australia-southeast2-a,0.12888,0.02543
 c2d-standard-2,2.0,8.0,,,,europe-central2,europe-central2-a,0.10994,0.02812
 c2d-standard-2,2.0,8.0,,,,europe-central2,europe-central2-b,0.10994,0.02812
+c2d-standard-2,2.0,8.0,,,,europe-north2,europe-north2-a,0.09534,0.03814
+c2d-standard-2,2.0,8.0,,,,europe-north2,europe-north2-b,0.09534,0.03814
 c2d-standard-2,2.0,8.0,,,,europe-southwest1,europe-southwest1-b,0.10714,0.02633
 c2d-standard-2,2.0,8.0,,,,europe-west1,europe-west1-b,0.09997,0.01461
 c2d-standard-2,2.0,8.0,,,,europe-west1,europe-west1-c,0.09997,0.01461
@@ -1984,6 +2018,8 @@ c2d-standard-32,32.0,128.0,,,,australia-southeast1,australia-southeast1-a,2.0620
 c2d-standard-32,32.0,128.0,,,,australia-southeast2,australia-southeast2-a,2.06208,0.40691
 c2d-standard-32,32.0,128.0,,,,europe-central2,europe-central2-a,1.7591,0.44986
 c2d-standard-32,32.0,128.0,,,,europe-central2,europe-central2-b,1.7591,0.44986
+c2d-standard-32,32.0,128.0,,,,europe-north2,europe-north2-a,1.52541,0.61017
+c2d-standard-32,32.0,128.0,,,,europe-north2,europe-north2-b,1.52541,0.61017
 c2d-standard-32,32.0,128.0,,,,europe-southwest1,europe-southwest1-b,1.71427,0.42131
 c2d-standard-32,32.0,128.0,,,,europe-west1,europe-west1-b,1.59958,0.23373
 c2d-standard-32,32.0,128.0,,,,europe-west1,europe-west1-c,1.59958,0.23373
@@ -2054,6 +2090,8 @@ c2d-standard-4,4.0,16.0,,,,australia-southeast1,australia-southeast1-a,0.25776,0
 c2d-standard-4,4.0,16.0,,,,australia-southeast2,australia-southeast2-a,0.25776,0.05086
 c2d-standard-4,4.0,16.0,,,,europe-central2,europe-central2-a,0.21989,0.05623
 c2d-standard-4,4.0,16.0,,,,europe-central2,europe-central2-b,0.21989,0.05623
+c2d-standard-4,4.0,16.0,,,,europe-north2,europe-north2-a,0.19068,0.07627
+c2d-standard-4,4.0,16.0,,,,europe-north2,europe-north2-b,0.19068,0.07627
 c2d-standard-4,4.0,16.0,,,,europe-southwest1,europe-southwest1-b,0.21428,0.05266
 c2d-standard-4,4.0,16.0,,,,europe-west1,europe-west1-b,0.19995,0.02922
 c2d-standard-4,4.0,16.0,,,,europe-west1,europe-west1-c,0.19995,0.02922
@@ -2124,6 +2162,8 @@ c2d-standard-56,56.0,224.0,,,,australia-southeast1,australia-southeast1-a,3.6086
 c2d-standard-56,56.0,224.0,,,,australia-southeast2,australia-southeast2-a,3.60864,0.7121
 c2d-standard-56,56.0,224.0,,,,europe-central2,europe-central2-a,3.07843,0.78725
 c2d-standard-56,56.0,224.0,,,,europe-central2,europe-central2-b,3.07843,0.78725
+c2d-standard-56,56.0,224.0,,,,europe-north2,europe-north2-a,2.66948,1.06779
+c2d-standard-56,56.0,224.0,,,,europe-north2,europe-north2-b,2.66948,1.06779
 c2d-standard-56,56.0,224.0,,,,europe-southwest1,europe-southwest1-b,2.99997,0.7373
 c2d-standard-56,56.0,224.0,,,,europe-west1,europe-west1-b,2.79927,0.40902
 c2d-standard-56,56.0,224.0,,,,europe-west1,europe-west1-c,2.79927,0.40902
@@ -2194,6 +2234,8 @@ c2d-standard-8,8.0,32.0,,,,australia-southeast1,australia-southeast1-a,0.51552,0
 c2d-standard-8,8.0,32.0,,,,australia-southeast2,australia-southeast2-a,0.51552,0.10173
 c2d-standard-8,8.0,32.0,,,,europe-central2,europe-central2-a,0.43978,0.11246
 c2d-standard-8,8.0,32.0,,,,europe-central2,europe-central2-b,0.43978,0.11246
+c2d-standard-8,8.0,32.0,,,,europe-north2,europe-north2-a,0.38135,0.15254
+c2d-standard-8,8.0,32.0,,,,europe-north2,europe-north2-b,0.38135,0.15254
 c2d-standard-8,8.0,32.0,,,,europe-southwest1,europe-southwest1-b,0.42857,0.10533
 c2d-standard-8,8.0,32.0,,,,europe-west1,europe-west1-b,0.3999,0.05843
 c2d-standard-8,8.0,32.0,,,,europe-west1,europe-west1-c,0.3999,0.05843
