@@ -1,6 +1,6 @@
 AcceleratorName,Clouds
 A10,"['Azure', 'Lambda', 'Modal', 'OCI', 'Shadeform']"
-A100,"['AWS', 'Azure', 'Cudo', 'GCP', 'Lambda', 'Modal', 'OCI', 'PrimeIntellect', 'Shadeform', 'Vast', 'Verda']"
+A100,"['AWS', 'Azure', 'Cudo', 'GCP', 'Lambda', 'Modal', 'OCI', 'PrimeIntellect', 'Shadeform', 'Vast']"
 A100-40GB,['Modal']
 A100-80GB,"['AWS', 'Azure', 'GCP', 'Lambda', 'Modal', 'OCI', 'Paperspace', 'PrimeIntellect', 'RunPod', 'Shadeform', 'Verda', 'scp']"
 A100-80GB-SXM,['RunPod']
@@ -12,6 +12,7 @@ A5000,['Shadeform']
 A6000,"['Lambda', 'PrimeIntellect', 'Shadeform']"
 B200,"['AWS', 'GCP', 'Lambda', 'Modal', 'OCI', 'PrimeIntellect', 'RunPod', 'Shadeform', 'Verda', 'nebius']"
 B300,"['AWS', 'Modal', 'OCI', 'Shadeform', 'Verda', 'nebius']"
+B300-CC,['Verda']
 GAUDI2,['Shadeform']
 GB200,['OCI']
 GB300,['OCI']
@@ -38,7 +39,6 @@ P4,['GCP']
 P4000,['Paperspace']
 PRO-6000-MIG-24GB,['RunPod']
 RTX PRO 4500,['AWS']
-RTX-6000-Ada,['Verda']
 RTX-PRO-6000,"['Modal', 'Verda']"
 RTX2000-Ada,['RunPod']
 RTX3060,['Vast']
