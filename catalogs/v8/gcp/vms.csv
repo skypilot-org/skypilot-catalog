@@ -5069,6 +5069,7 @@ c4-highcpu-144,144.0,288.0,,,,europe-west8,europe-west8-b,7.10354,2.0592
 c4-highcpu-144,144.0,288.0,,,,europe-west8,europe-west8-c,7.10354,2.0592
 c4-highcpu-144,144.0,288.0,,,,europe-west9,europe-west9-a,7.10354,0.97949
 c4-highcpu-144,144.0,288.0,,,,europe-west9,europe-west9-b,7.10354,0.97949
+c4-highcpu-144,144.0,288.0,,,,me-central1,me-central1-b,7.44035,2.00938
 c4-highcpu-144,144.0,288.0,,,,me-central1,me-central1-c,7.44035,2.00938
 c4-highcpu-144,144.0,288.0,,,,me-central2,me-central2-a,9.79799,1.18656
 c4-highcpu-144,144.0,288.0,,,,me-west1,me-west1-b,6.73612,0.81763
@@ -5634,6 +5635,7 @@ c4-highcpu-288,288.0,576.0,,,,europe-west8,europe-west8-b,14.20709,4.1184
 c4-highcpu-288,288.0,576.0,,,,europe-west8,europe-west8-c,14.20709,4.1184
 c4-highcpu-288,288.0,576.0,,,,europe-west9,europe-west9-a,14.20709,1.95898
 c4-highcpu-288,288.0,576.0,,,,europe-west9,europe-west9-b,14.20709,1.95898
+c4-highcpu-288,288.0,576.0,,,,me-central1,me-central1-b,14.8807,4.01875
 c4-highcpu-288,288.0,576.0,,,,me-central1,me-central1-c,14.8807,4.01875
 c4-highcpu-288,288.0,576.0,,,,me-central2,me-central2-a,19.59598,2.37312
 c4-highcpu-288,288.0,576.0,,,,me-west1,me-west1-b,13.47224,1.63526
@@ -6314,6 +6316,7 @@ c4-highmem-144,144.0,1116.0,,,,europe-west8,europe-west8-b,10.88591,3.1563
 c4-highmem-144,144.0,1116.0,,,,europe-west8,europe-west8-c,10.88591,3.1563
 c4-highmem-144,144.0,1116.0,,,,europe-west9,europe-west9-a,10.88591,1.50196
 c4-highmem-144,144.0,1116.0,,,,europe-west9,europe-west9-b,10.88591,1.50196
+c4-highmem-144,144.0,1116.0,,,,me-central1,me-central1-b,11.40206,3.07915
 c4-highmem-144,144.0,1116.0,,,,me-central1,me-central1-c,11.40206,3.07915
 c4-highmem-144,144.0,1116.0,,,,me-central2,me-central2-a,15.01505,1.81584
 c4-highmem-144,144.0,1116.0,,,,me-west1,me-west1-b,10.32285,1.2515
@@ -7251,6 +7254,7 @@ c4-highmem-288,288.0,2232.0,,,,europe-west8,europe-west8-b,21.77183,6.3126
 c4-highmem-288,288.0,2232.0,,,,europe-west8,europe-west8-c,21.77183,6.3126
 c4-highmem-288,288.0,2232.0,,,,europe-west9,europe-west9-a,21.77183,3.00391
 c4-highmem-288,288.0,2232.0,,,,europe-west9,europe-west9-b,21.77183,3.00391
+c4-highmem-288,288.0,2232.0,,,,me-central1,me-central1-b,22.80411,6.1583
 c4-highmem-288,288.0,2232.0,,,,me-central1,me-central1-c,22.80411,6.1583
 c4-highmem-288,288.0,2232.0,,,,me-central2,me-central2-a,30.03011,3.63168
 c4-highmem-288,288.0,2232.0,,,,me-west1,me-west1-b,20.6457,2.50301
@@ -8553,6 +8557,7 @@ c4-standard-144,144.0,540.0,,,,europe-west8,europe-west8-b,8.2547,2.3931
 c4-standard-144,144.0,540.0,,,,europe-west8,europe-west8-c,8.2547,2.3931
 c4-standard-144,144.0,540.0,,,,europe-west9,europe-west9-a,8.2547,1.1385
 c4-standard-144,144.0,540.0,,,,europe-west9,europe-west9-b,8.2547,1.1385
+c4-standard-144,144.0,540.0,,,,me-central1,me-central1-b,8.64609,2.33496
 c4-standard-144,144.0,540.0,,,,me-central1,me-central1-c,8.64609,2.33496
 c4-standard-144,144.0,540.0,,,,me-central2,me-central2-a,11.38579,1.37808
 c4-standard-144,144.0,540.0,,,,me-west1,me-west1-b,7.82773,0.94968
@@ -9486,6 +9491,7 @@ c4-standard-288,288.0,1080.0,,,,europe-west8,europe-west8-b,16.5094,4.7862
 c4-standard-288,288.0,1080.0,,,,europe-west8,europe-west8-c,16.5094,4.7862
 c4-standard-288,288.0,1080.0,,,,europe-west9,europe-west9-a,16.5094,2.277
 c4-standard-288,288.0,1080.0,,,,europe-west9,europe-west9-b,16.5094,2.277
+c4-standard-288,288.0,1080.0,,,,me-central1,me-central1-b,17.29217,4.66992
 c4-standard-288,288.0,1080.0,,,,me-central1,me-central1-c,17.29217,4.66992
 c4-standard-288,288.0,1080.0,,,,me-central2,me-central2-a,22.77158,2.75616
 c4-standard-288,288.0,1080.0,,,,me-west1,me-west1-b,15.65546,1.89936
