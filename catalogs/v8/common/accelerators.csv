@@ -26,7 +26,7 @@ H200-SXM,['RunPod']
 Inferentia,['AWS']
 Inferentia2,['AWS']
 K80,['Azure']
-L4,"['AWS', 'GCP', 'Modal', 'RunPod', 'Shadeform']"
+L4,"['AWS', 'GCP', 'Modal', 'RunPod', 'Seeweb', 'Shadeform']"
 L40,"['PrimeIntellect', 'RunPod', 'Shadeform']"
 L40S,"['AWS', 'Cudo', 'Modal', 'OCI', 'PrimeIntellect', 'RunPod', 'Seeweb', 'Shadeform', 'Vast', 'Verda', 'nebius']"
 M4000,['Paperspace']
@@ -40,6 +40,7 @@ PRO-6000-MIG-24GB,['RunPod']
 RTX PRO 4500,['AWS']
 RTX PRO 6000 96GB,['Seeweb']
 RTX-6000-Ada,['Verda']
+RTX-A6000,['Verda']
 RTX-PRO-6000,"['Modal', 'Verda']"
 RTX2000-Ada,['RunPod']
 RTX3060,['Vast']
