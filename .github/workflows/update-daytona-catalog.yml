@@ -1,7 +1,8 @@
 name: "update-daytona-catalog"
 on:
-  schedule:
-    - cron: '25 */7 * * *'    # Every 7 hours (coprimes with 24)
+  # Disabled until the Daytona provider is merged into skypilot master.
+  # schedule:
+  #   - cron: '25 */7 * * *'    # Every 7 hours (coprimes with 24)
     # The frequency can be tuned for the trade-off between
     # freshness of the price and github action cost/user downloading
     # overhead of the update.
