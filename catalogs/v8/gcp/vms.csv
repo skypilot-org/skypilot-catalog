@@ -7406,6 +7406,7 @@ c4-highmem-288-lssd-metal,288.0,2232.0,,,,europe-west4,europe-west4-b,19.70726,9
 c4-highmem-288-lssd-metal,288.0,2232.0,,,,europe-west4,europe-west4-c,19.70726,9.85738
 c4-highmem-288-lssd-metal,288.0,2232.0,,,,europe-west8,europe-west8-b,21.77183,6.3126
 c4-highmem-288-lssd-metal,288.0,2232.0,,,,me-central2,me-central2-a,30.03011,3.79397
+c4-highmem-288-lssd-metal,288.0,2232.0,,,,northamerica-northeast2,northamerica-northeast2-b,20.66635,7.64381
 c4-highmem-288-lssd-metal,288.0,2232.0,,,,northamerica-northeast2,northamerica-northeast2-c,20.66635,7.64381
 c4-highmem-288-lssd-metal,288.0,2232.0,,,,us-central1,us-central1-a,18.76882,11.23394
 c4-highmem-288-lssd-metal,288.0,2232.0,,,,us-central1,us-central1-b,18.76882,11.23394
@@ -7444,6 +7445,7 @@ c4-highmem-288-metal,288.0,2232.0,,,,europe-west4,europe-west4-c,19.70726,9.8573
 c4-highmem-288-metal,288.0,2232.0,,,,europe-west8,europe-west8-b,21.77183,6.3126
 c4-highmem-288-metal,288.0,2232.0,,,,me-central2,me-central2-a,30.03011,3.79397
 c4-highmem-288-metal,288.0,2232.0,,,,northamerica-northeast1,northamerica-northeast1-a,20.66635,5.31173
+c4-highmem-288-metal,288.0,2232.0,,,,northamerica-northeast2,northamerica-northeast2-b,20.66635,7.64381
 c4-highmem-288-metal,288.0,2232.0,,,,northamerica-northeast2,northamerica-northeast2-c,20.66635,7.64381
 c4-highmem-288-metal,288.0,2232.0,,,,us-central1,us-central1-a,18.76882,11.23394
 c4-highmem-288-metal,288.0,2232.0,,,,us-central1,us-central1-b,18.76882,11.23394
