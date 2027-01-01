@@ -6,7 +6,7 @@ A100-80GB,"['AWS', 'Azure', 'GCP', 'Lambda', 'Modal', 'OCI', 'Paperspace', 'Prim
 A100-80GB-SXM,['RunPod']
 A10G,['AWS']
 A40,"['RunPod', 'Shadeform']"
-A4000,"['Paperspace', 'PrimeIntellect', 'Shadeform']"
+A4000,"['Paperspace', 'PrimeIntellect']"
 A6000,"['Lambda', 'PrimeIntellect', 'Shadeform']"
 B200,"['AWS', 'GCP', 'Lambda', 'Modal', 'OCI', 'PrimeIntellect', 'RunPod', 'Verda', 'nebius']"
 B300,"['AWS', 'Modal', 'OCI', 'Verda', 'nebius']"
@@ -21,6 +21,7 @@ H100-NVLINK,['Fluidstack']
 H100-SXM,"['Cudo', 'RunPod']"
 H200,"['AWS', 'GCP', 'Mithril', 'Modal', 'OCI', 'PrimeIntellect', 'Shadeform', 'Vast', 'Verda', 'Yotta', 'nebius']"
 H200-SXM,['RunPod']
+H200-nvl,['Shadeform']
 Inferentia,['AWS']
 Inferentia2,['AWS']
 K80,['Azure']
@@ -42,13 +43,14 @@ RTX2000-Ada,['RunPod']
 RTX3060,['Vast']
 RTX3090,"['RunPod', 'Vast']"
 RTX4000-Ada,['RunPod']
+RTX4000Ada,['Shadeform']
 RTX4060,['Vast']
 RTX4070,['Vast']
 RTX4090,"['RunPod', 'Shadeform', 'Vast']"
 RTX5070,['Vast']
 RTX5090,"['RunPod', 'Shadeform', 'Vast', 'Yotta']"
 RTX5880-Ada,['Vast']
-RTX6000,"['Lambda', 'Shadeform', 'nebius']"
+RTX6000,"['Lambda', 'nebius']"
 RTX6000-Ada,"['RunPod', 'Vast']"
 RTX6000Ada,"['PrimeIntellect', 'Shadeform']"
 RTXA4000,['RunPod']
